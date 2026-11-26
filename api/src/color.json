@@ -1,0 +1,34 @@
+{
+    "RAL 1000": {
+        "name": "Grünbeige",
+        "hex": "#D6C794"
+    },
+    "RAL 1002": {
+        "name": "Beige",
+        "hex": "#D9BA8C"
+    },
+    "RAL 1003": {
+        "name": "Signalgelb",
+        "hex": "#D6B075"
+    },
+    "RAL 1004": {
+        "name": "Goldgelb",
+        "hex": "#E39624"
+    },
+    "RAL 1005": {
+        "name": "Honiggelb",
+        "hex": "#C98721"
+    },
+    "RAL 1006": {
+        "name": "Maisgelb",
+        "hex": "#E0821F"
+    },
+    "RAL 1007": {
+        "name": "Narzissengelb",
+        "hex": "#E37A1F"
+    },
+    "RAL 1008": {
+        "name": "Braubeige",
+        "hex": "#AD7A4F"
+    }
+}
