@@ -88,7 +88,6 @@ $("search").addEventListener("input", () => {
 });
 
 $("open-add").onclick = () => {
-  $("add-error").hidden = true;
   $("add-form").reset();
   $("add-picker").value = "#D6C794";
   $("add-hex").value = "#D6C794";
@@ -106,7 +105,6 @@ $("add-hex").oninput = () => {
 
 $("add-form").onsubmit = async (e) => {
   e.preventDefault();
-  $("add-error").hidden = true;
   try {
     const created = await api("/colors", {
       method: "POST",
@@ -120,8 +118,7 @@ $("add-form").onsubmit = async (e) => {
     toast(`${created.code} gespeichert`);
     loadColors();
   } catch (err) {
-    $("add-error").textContent = err.message;
-    $("add-error").hidden = false;
+    toast(err.message);
   }
 };
 

@@ -26,10 +26,4 @@ class ColorController:
 
     @staticmethod
     def create(item: Color) -> dict[str, Any]:
-        if not item.code.strip() or not item.name.strip():
-            raise HTTPException(status_code=400, detail="Code und Name dürfen nicht leer sein")
-        if not ColorModel.is_valid_hex(item.hex):
-            raise HTTPException(status_code=400, detail="Ungültiger Hex-Code (erwartet z. B. #D6C794)")
-        if ColorModel.get_by_code(item.code) is not None:
-            raise HTTPException(status_code=409, detail=f"Farbe '{item.code.strip()}' existiert bereits")
         return ColorModel.create(item.code, item.name, item.hex)

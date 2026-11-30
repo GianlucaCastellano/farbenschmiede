@@ -19,11 +19,6 @@ class ColorModel:
         return "#" + hex_code.strip().lstrip("#").upper()
 
     @staticmethod
-    def is_valid_hex(hex_code: str) -> bool:
-        clean = hex_code.strip().lstrip("#").upper()
-        return len(clean) == 6 and all(c in "0123456789ABCDEF" for c in clean)
-
-    @staticmethod
     def get_all() -> dict[str, Any]:
         return loadColors()
 
