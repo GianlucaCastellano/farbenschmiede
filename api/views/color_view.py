@@ -16,13 +16,8 @@ async def status():
 
 
 @router.get("/colors")
-async def read_colors():
-    return ColorController.get_all()
-
-
-@router.get("/colors/search")
-async def search_colors(q: str | None = None):
-    return ColorController.search(q)
+async def read_colors(q: str | None = None):
+    return ColorController.get_all(q)
 
 
 @router.get("/colors/{color_id}", response_model=Color)

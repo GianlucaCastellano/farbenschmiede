@@ -59,7 +59,7 @@ function renderColors(colors) {
 
 async function loadColors() {
   const q = $("search").value.trim();
-  const path = q ? `/colors/search?q=${encodeURIComponent(q)}` : "/colors";
+  const path = q ? `/colors?q=${encodeURIComponent(q)}` : "/colors";
   try {
     const data = await api(path);
     renderColors(data.colors);

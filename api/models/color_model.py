@@ -19,27 +19,7 @@ class ColorModel:
         return "#" + hex_code.strip().lstrip("#").upper()
 
     @staticmethod
-    def get_all() -> dict[str, Any]:
-        return loadColors()
-
-    @staticmethod
-    def get_by_code(code: str) -> dict[str, Any] | None:
-        target = code.strip().lower()
-        for key, data in loadColors().items():
-            if key.lower() == target:
-                return {"code": key, **data}
-        return None
-
-    @staticmethod
-    def get_by_hex(hex_code: str) -> dict[str, Any] | None:
-        target = ColorModel.normalize_hex(hex_code)
-        for key, data in loadColors().items():
-            if data.get("hex", "").upper() == target:
-                return {"code": key, **data}
-        return None
-
-    @staticmethod
-    def search(q: str | None = None) -> dict[str, Any]:
+    def get_all(q: str | None = None) -> dict[str, Any]:
         if not q or not q.strip():
             return loadColors()
 
@@ -52,6 +32,15 @@ class ColorModel:
             or term in data.get("name", "").lower()
             or hex_term in data.get("hex", "").lstrip("#").lower()
         }
+
+    @staticmethod
+    def get_one(color_id: str) -> dict[str, Any] | None:
+        target = color_id.strip().lower()
+        hex_target = ColorModel.normalize_hex(color_id)
+        for key, data in loadColors().items():
+            if key.lower() == target or data.get("hex", "").upper() == hex_target:
+                return {"code": key, **data}
+        return None
 
     @staticmethod
     def create(code: str, name: str, hex_code: str) -> dict[str, Any]:

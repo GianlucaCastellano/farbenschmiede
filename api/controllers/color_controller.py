@@ -9,17 +9,12 @@ except ImportError:
 
 class ColorController:
     @staticmethod
-    def get_all() -> dict[str, Any]:
-        return {"colors": ColorModel.get_all()}
-
-    @staticmethod
-    def search(q: str | None = None) -> dict[str, Any]:
-        results = ColorModel.search(q)
-        return {"count": len(results), "colors": results}
+    def get_all(q: str | None = None) -> dict[str, Any]:
+        return {"colors": ColorModel.get_all(q)}
 
     @staticmethod
     def get_one(color_id: str) -> dict[str, Any]:
-        color = ColorModel.get_by_code(color_id) or ColorModel.get_by_hex(color_id)
+        color = ColorModel.get_one(color_id)
         if color is None:
             raise HTTPException(status_code=404, detail="Farbe nicht gefunden")
         return color
