@@ -27,8 +27,748 @@
         "name": "Narzissengelb",
         "hex": "#E37A1F"
     },
-    "RAL 1008": {
-        "name": "Braubeige",
+    "RAL 1011": {
+        "name": "Braunbeige",
         "hex": "#AD7A4F"
+    },
+    "RAL 1012": {
+        "name": "Zitronengelb",
+        "hex": "#E3B838"
+    },
+    "RAL 1013": {
+        "name": "Perlweiß",
+        "hex": "#FFF5E3"
+    },
+    "RAL 1014": {
+        "name": "Elfenbein",
+        "hex": "#F0D6AB"
+    },
+    "RAL 1015": {
+        "name": "Hellelfenbein",
+        "hex": "#FCEBCC"
+    },
+    "RAL 1016": {
+        "name": "Schwefelgelb",
+        "hex": "#FFF542"
+    },
+    "RAL 1017": {
+        "name": "Safrangelb",
+        "hex": "#FFAB55"
+    },
+    "RAL 1018": {
+        "name": "Zinkgelb",
+        "hex": "#FFD64D"
+    },
+    "RAL 1019": {
+        "name": "Graubeige",
+        "hex": "#A38C7A"
+    },
+    "RAL 1020": {
+        "name": "Olivgelb",
+        "hex": "#9C8F61"
+    },
+    "RAL 1021": {
+        "name": "Rapsgelb",
+        "hex": "#FCBD1F"
+    },
+    "RAL 1023": {
+        "name": "Verkehrsgelb",
+        "hex": "#FCB821"
+    },
+    "RAL 1024": {
+        "name": "Ockergelb",
+        "hex": "#B58C4F"
+    },
+    "RAL 1026": {
+        "name": "Leuchtgelb",
+        "hex": "#FFFF0A"
+    },
+    "RAL 1027": {
+        "name": "Currygelb",
+        "hex": "#997521"
+    },
+    "RAL 1028": {
+        "name": "Melonengelb",
+        "hex": "#FF8C1A"
+    },
+    "RAL 1032": {
+        "name": "Ginstergelb",
+        "hex": "#E3A329"
+    },
+    "RAL 1033": {
+        "name": "Dahliengelb",
+        "hex": "#FF9436"
+    },
+    "RAL 1034": {
+        "name": "Pastellgelb",
+        "hex": "#F7995C"
+    },
+    "RAL 2000": {
+        "name": "Gelborange",
+        "hex": "#E05E1F"
+    },
+    "RAL 2001": {
+        "name": "Rotorange",
+        "hex": "#BA2E21"
+    },
+    "RAL 2002": {
+        "name": "Blutorange",
+        "hex": "#CC241C"
+    },
+    "RAL 2003": {
+        "name": "Pastellorange",
+        "hex": "#FF6336"
+    },
+    "RAL 2004": {
+        "name": "Reinorange",
+        "hex": "#F23B1C"
+    },
+    "RAL 2005": {
+        "name": "Leuchtorange",
+        "hex": "#FC1C14"
+    },
+    "RAL 2007": {
+        "name": "Leuchthellorange",
+        "hex": "#FF7521"
+    },
+    "RAL 2008": {
+        "name": "Hellrotorange",
+        "hex": "#FA4F29"
+    },
+    "RAL 2009": {
+        "name": "Verkehrsorange",
+        "hex": "#EB3B1C"
+    },
+    "RAL 2010": {
+        "name": "Signalorange",
+        "hex": "#D44529"
+    },
+    "RAL 2011": {
+        "name": "Tieforange",
+        "hex": "#ED5C29"
+    },
+    "RAL 2012": {
+        "name": "Lachsorange",
+        "hex": "#DE5247"
+    },
+    "RAL 3000": {
+        "name": "Feuerrot",
+        "hex": "#AB1F1C"
+    },
+    "RAL 3001": {
+        "name": "Signalrot",
+        "hex": "#A3171A"
+    },
+    "RAL 3002": {
+        "name": "Karminrot",
+        "hex": "#A31A1A"
+    },
+    "RAL 3003": {
+        "name": "Rubinrot",
+        "hex": "#8A1214"
+    },
+    "RAL 3004": {
+        "name": "Purpurrot",
+        "hex": "#690F14"
+    },
+    "RAL 3005": {
+        "name": "Weinrot",
+        "hex": "#4F121A"
+    },
+    "RAL 3007": {
+        "name": "Schwarzrot",
+        "hex": "#2E121A"
+    },
+    "RAL 3009": {
+        "name": "Oxidrot",
+        "hex": "#5E2121"
+    },
+    "RAL 3011": {
+        "name": "Braunrot",
+        "hex": "#781417"
+    },
+    "RAL 3012": {
+        "name": "Beigerot",
+        "hex": "#CC8273"
+    },
+    "RAL 3013": {
+        "name": "Tomatenrot",
+        "hex": "#961F1C"
+    },
+    "RAL 3014": {
+        "name": "Altrosa",
+        "hex": "#D96675"
+    },
+    "RAL 3015": {
+        "name": "Hellrosa",
+        "hex": "#E89CB5"
+    },
+    "RAL 3016": {
+        "name": "Korallenrot",
+        "hex": "#A62426"
+    },
+    "RAL 3017": {
+        "name": "Rosé",
+        "hex": "#D13654"
+    },
+    "RAL 3018": {
+        "name": "Erdbeerrot",
+        "hex": "#CF2942"
+    },
+    "RAL 3020": {
+        "name": "Verkehrsrot",
+        "hex": "#C71712"
+    },
+    "RAL 3022": {
+        "name": "Lachsrot",
+        "hex": "#D9594F"
+    },
+    "RAL 3024": {
+        "name": "Leuchtrot",
+        "hex": "#FC0A1C"
+    },
+    "RAL 3026": {
+        "name": "Leuchthellrot",
+        "hex": "#FC1414"
+    },
+    "RAL 3027": {
+        "name": "Himbeerrot",
+        "hex": "#B51233"
+    },
+    "RAL 3031": {
+        "name": "Orientrot",
+        "hex": "#A61C2E"
+    },
+    "RAL 4001": {
+        "name": "Rotlila",
+        "hex": "#824080"
+    },
+    "RAL 4002": {
+        "name": "Rotviolett",
+        "hex": "#8F2640"
+    },
+    "RAL 4003": {
+        "name": "Erikaviolett",
+        "hex": "#C9388C"
+    },
+    "RAL 4004": {
+        "name": "Bordeauxviolett",
+        "hex": "#5C082B"
+    },
+    "RAL 4005": {
+        "name": "Blaulila",
+        "hex": "#633D9C"
+    },
+    "RAL 4006": {
+        "name": "Verkehrspurpur",
+        "hex": "#910F66"
+    },
+    "RAL 4007": {
+        "name": "Purpurviolett",
+        "hex": "#380A2E"
+    },
+    "RAL 4008": {
+        "name": "Signalviolett",
+        "hex": "#7D1F7A"
+    },
+    "RAL 4009": {
+        "name": "Pastellviolett",
+        "hex": "#9E7394"
+    },
+    "RAL 4010": {
+        "name": "Telemagenta",
+        "hex": "#BF1773"
+    },
+    "RAL 5000": {
+        "name": "Violettblau",
+        "hex": "#17336B"
+    },
+    "RAL 5001": {
+        "name": "Grünblau",
+        "hex": "#0A3354"
+    },
+    "RAL 5002": {
+        "name": "Ultramarinblau",
+        "hex": "#000F75"
+    },
+    "RAL 5003": {
+        "name": "Saphirblau",
+        "hex": "#001745"
+    },
+    "RAL 5004": {
+        "name": "Schwarzblau",
+        "hex": "#030D1F"
+    },
+    "RAL 5005": {
+        "name": "Signalblau",
+        "hex": "#002E7A"
+    },
+    "RAL 5007": {
+        "name": "Brillantblau",
+        "hex": "#264F87"
+    },
+    "RAL 5008": {
+        "name": "Graublau",
+        "hex": "#1A2938"
+    },
+    "RAL 5009": {
+        "name": "Azurblau",
+        "hex": "#174570"
+    },
+    "RAL 5010": {
+        "name": "Enzianblau",
+        "hex": "#002B70"
+    },
+    "RAL 5011": {
+        "name": "Stahlblau",
+        "hex": "#03142E"
+    },
+    "RAL 5012": {
+        "name": "Lichtblau",
+        "hex": "#2973B8"
+    },
+    "RAL 5013": {
+        "name": "Kobaltblau",
+        "hex": "#001245"
+    },
+    "RAL 5014": {
+        "name": "Taubenblau",
+        "hex": "#4D6999"
+    },
+    "RAL 5015": {
+        "name": "Himmelblau",
+        "hex": "#1761AB"
+    },
+    "RAL 5017": {
+        "name": "Verkehrsblau",
+        "hex": "#003B80"
+    },
+    "RAL 5018": {
+        "name": "Türkisblau",
+        "hex": "#389482"
+    },
+    "RAL 5019": {
+        "name": "Capriblau",
+        "hex": "#0A4278"
+    },
+    "RAL 5020": {
+        "name": "Ozeanblau",
+        "hex": "#053333"
+    },
+    "RAL 5021": {
+        "name": "Wasserblau",
+        "hex": "#1A7A63"
+    },
+    "RAL 5022": {
+        "name": "Nachtblau",
+        "hex": "#00084F"
+    },
+    "RAL 5023": {
+        "name": "Fernblau",
+        "hex": "#2E528F"
+    },
+    "RAL 5024": {
+        "name": "Pastellblau",
+        "hex": "#578CB5"
+    },
+    "RAL 6000": {
+        "name": "Patinagrün",
+        "hex": "#337854"
+    },
+    "RAL 6001": {
+        "name": "Smaragdgrün",
+        "hex": "#266629"
+    },
+    "RAL 6002": {
+        "name": "Laubgrün",
+        "hex": "#265721"
+    },
+    "RAL 6003": {
+        "name": "Olivgrün",
+        "hex": "#3D452E"
+    },
+    "RAL 6004": {
+        "name": "Blaugrün",
+        "hex": "#0D3B2E"
+    },
+    "RAL 6005": {
+        "name": "Moosgrün",
+        "hex": "#0A381F"
+    },
+    "RAL 6006": {
+        "name": "Grauoliv",
+        "hex": "#292B24"
+    },
+    "RAL 6007": {
+        "name": "Flaschengrün",
+        "hex": "#1C2617"
+    },
+    "RAL 6008": {
+        "name": "Braungrün",
+        "hex": "#21211A"
+    },
+    "RAL 6009": {
+        "name": "Tannengrün",
+        "hex": "#17291C"
+    },
+    "RAL 6010": {
+        "name": "Grasgrün",
+        "hex": "#366926"
+    },
+    "RAL 6011": {
+        "name": "Resedagrün",
+        "hex": "#5E7D4F"
+    },
+    "RAL 6012": {
+        "name": "Schwarzgrün",
+        "hex": "#1F2E2B"
+    },
+    "RAL 6013": {
+        "name": "Schilfgrün",
+        "hex": "#75734F"
+    },
+    "RAL 6014": {
+        "name": "Gelboliv",
+        "hex": "#333026"
+    },
+    "RAL 6015": {
+        "name": "Schwarzoliv",
+        "hex": "#292B26"
+    },
+    "RAL 6016": {
+        "name": "Türkisgrün",
+        "hex": "#0F7033"
+    },
+    "RAL 6017": {
+        "name": "Maigrün",
+        "hex": "#408236"
+    },
+    "RAL 6018": {
+        "name": "Gelbgrün",
+        "hex": "#4FA833"
+    },
+    "RAL 6019": {
+        "name": "Weißgrün",
+        "hex": "#BFE3BA"
+    },
+    "RAL 6020": {
+        "name": "Chromoxidgrün",
+        "hex": "#263829"
+    },
+    "RAL 6021": {
+        "name": "Blaßgrün",
+        "hex": "#85A67A"
+    },
+    "RAL 6022": {
+        "name": "Braunoliv",
+        "hex": "#2B261C"
+    },
+    "RAL 6024": {
+        "name": "Verkehrsgrün",
+        "hex": "#249140"
+    },
+    "RAL 6025": {
+        "name": "Farngrün",
+        "hex": "#4A6E33"
+    },
+    "RAL 6026": {
+        "name": "Opalgrün",
+        "hex": "#0A5C33"
+    },
+    "RAL 6027": {
+        "name": "Lichtgrün",
+        "hex": "#7DCCBD"
+    },
+    "RAL 6028": {
+        "name": "Kieferngrün",
+        "hex": "#264A33"
+    },
+    "RAL 6029": {
+        "name": "Minzgrün",
+        "hex": "#127826"
+    },
+    "RAL 6032": {
+        "name": "Signalgrün",
+        "hex": "#298A40"
+    },
+    "RAL 6033": {
+        "name": "Minttürkis",
+        "hex": "#428C78"
+    },
+    "RAL 6034": {
+        "name": "Pastelltürkis",
+        "hex": "#7DBDB5"
+    },
+    "RAL 7000": {
+        "name": "Fehgrau",
+        "hex": "#738591"
+    },
+    "RAL 7001": {
+        "name": "Silbergrau",
+        "hex": "#8794A6"
+    },
+    "RAL 7002": {
+        "name": "Olivgrau",
+        "hex": "#7A7561"
+    },
+    "RAL 7003": {
+        "name": "Moosgrau",
+        "hex": "#707061"
+    },
+    "RAL 7004": {
+        "name": "Signalgrau",
+        "hex": "#9C9CA6"
+    },
+    "RAL 7005": {
+        "name": "Mausgrau",
+        "hex": "#616969"
+    },
+    "RAL 7006": {
+        "name": "Beigegrau",
+        "hex": "#6B6157"
+    },
+    "RAL 7008": {
+        "name": "Khakigrau",
+        "hex": "#695438"
+    },
+    "RAL 7009": {
+        "name": "Grüngrau",
+        "hex": "#4D524A"
+    },
+    "RAL 7010": {
+        "name": "Zeltgrau",
+        "hex": "#4A4F4A"
+    },
+    "RAL 7011": {
+        "name": "Eisengrau",
+        "hex": "#404A54"
+    },
+    "RAL 7012": {
+        "name": "Basaltgrau",
+        "hex": "#4A5459"
+    },
+    "RAL 7013": {
+        "name": "Braungrau",
+        "hex": "#474238"
+    },
+    "RAL 7015": {
+        "name": "Schiefergrau",
+        "hex": "#3D4252"
+    },
+    "RAL 7016": {
+        "name": "Anthrazitgrau",
+        "hex": "#262E38"
+    },
+    "RAL 7021": {
+        "name": "Schwarzgrau",
+        "hex": "#1A2129"
+    },
+    "RAL 7022": {
+        "name": "Umbragrau",
+        "hex": "#3D3D3B"
+    },
+    "RAL 7023": {
+        "name": "Betongrau",
+        "hex": "#7A7D75"
+    },
+    "RAL 7024": {
+        "name": "Graphitgrau",
+        "hex": "#303845"
+    },
+    "RAL 7026": {
+        "name": "Granitgrau",
+        "hex": "#263338"
+    },
+    "RAL 7030": {
+        "name": "Steingrau",
+        "hex": "#918F87"
+    },
+    "RAL 7031": {
+        "name": "Blaugrau",
+        "hex": "#4D5C6B"
+    },
+    "RAL 7032": {
+        "name": "Kieselgrau",
+        "hex": "#BDBAAB"
+    },
+    "RAL 7033": {
+        "name": "Zementgrau",
+        "hex": "#7A8275"
+    },
+    "RAL 7034": {
+        "name": "Gelbgrau",
+        "hex": "#8F8770"
+    },
+    "RAL 7035": {
+        "name": "Lichtgrau",
+        "hex": "#D4D9DB"
+    },
+    "RAL 7036": {
+        "name": "Platingrau",
+        "hex": "#9E969C"
+    },
+    "RAL 7037": {
+        "name": "Staubgrau",
+        "hex": "#7A7D80"
+    },
+    "RAL 7038": {
+        "name": "Achatgrau",
+        "hex": "#BABDBA"
+    },
+    "RAL 7039": {
+        "name": "Quarzgrau",
+        "hex": "#615E59"
+    },
+    "RAL 7040": {
+        "name": "Fenstergrau",
+        "hex": "#9EA3B0"
+    },
+    "RAL 7042": {
+        "name": "Verkehrsgrau a",
+        "hex": "#8F9699"
+    },
+    "RAL 7043": {
+        "name": "Verkehrsgrau B",
+        "hex": "#404545"
+    },
+    "RAL 7044": {
+        "name": "Seidengrau",
+        "hex": "#C2BFB8"
+    },
+    "RAL 7045": {
+        "name": "Telegrau 1",
+        "hex": "#8F949E"
+    },
+    "RAL 7046": {
+        "name": "Telegrau 2",
+        "hex": "#78828C"
+    },
+    "RAL 7047": {
+        "name": "Telegrau 4",
+        "hex": "#D9D6DB"
+    },
+    "RAL 8000": {
+        "name": "Grünbraun",
+        "hex": "#7D5C38"
+    },
+    "RAL 8001": {
+        "name": "Ockerbraun",
+        "hex": "#91522E"
+    },
+    "RAL 8002": {
+        "name": "Signalbraun",
+        "hex": "#6E3B30"
+    },
+    "RAL 8003": {
+        "name": "Lehmbraun",
+        "hex": "#733B24"
+    },
+    "RAL 8004": {
+        "name": "Kupferbraun",
+        "hex": "#85382B"
+    },
+    "RAL 8007": {
+        "name": "Rehbraun",
+        "hex": "#5E331F"
+    },
+    "RAL 8008": {
+        "name": "Olivbraun",
+        "hex": "#633D24"
+    },
+    "RAL 8011": {
+        "name": "Nußbraun",
+        "hex": "#47261C"
+    },
+    "RAL 8012": {
+        "name": "Rotbraun",
+        "hex": "#541F1F"
+    },
+    "RAL 8014": {
+        "name": "Sepiabraun",
+        "hex": "#38261C"
+    },
+    "RAL 8015": {
+        "name": "Kastanienbraun",
+        "hex": "#4D1F1C"
+    },
+    "RAL 8016": {
+        "name": "Mahagonibraun",
+        "hex": "#3D1F1C"
+    },
+    "RAL 8017": {
+        "name": "Schokoladenbraun",
+        "hex": "#2E1C1C"
+    },
+    "RAL 8019": {
+        "name": "Graubraun",
+        "hex": "#2B2629"
+    },
+    "RAL 8022": {
+        "name": "Schwarzbraun",
+        "hex": "#0D080D"
+    },
+    "RAL 8023": {
+        "name": "Orangebraun",
+        "hex": "#9C4529"
+    },
+    "RAL 8024": {
+        "name": "Beigebraun",
+        "hex": "#6E4030"
+    },
+    "RAL 8025": {
+        "name": "Blaßbraun",
+        "hex": "#664A3D"
+    },
+    "RAL 8028": {
+        "name": "Terrabraun",
+        "hex": "#402E21"
+    },
+    "RAL 9001": {
+        "name": "Crèmeweiß",
+        "hex": "#FFFCF0"
+    },
+    "RAL 9002": {
+        "name": "Grauweiß",
+        "hex": "#F0EDE6"
+    },
+    "RAL 9003": {
+        "name": "Signalweiß",
+        "hex": "#FFFFFF"
+    },
+    "RAL 9004": {
+        "name": "Signalschwarz",
+        "hex": "#1C1C21"
+    },
+    "RAL 9005": {
+        "name": "Tiefschwarz",
+        "hex": "#03050A"
+    },
+    "RAL 9006": {
+        "name": "Weißaluminium",
+        "hex": "#A6ABB5"
+    },
+    "RAL 9007": {
+        "name": "Graualuminium",
+        "hex": "#7D7A78"
+    },
+    "RAL 9010": {
+        "name": "Reinweiß",
+        "hex": "#FAFFFF"
+    },
+    "RAL 9011": {
+        "name": "Graphitschwarz",
+        "hex": "#0D121A"
+    },
+    "RAL 9016": {
+        "name": "Verkehrsweiß",
+        "hex": "#FCFFFF"
+    },
+    "RAL 9017": {
+        "name": "Verkehrsschwarz",
+        "hex": "#14171C"
+    },
+    "RAL 9018": {
+        "name": "Papyrusweiß",
+        "hex": "#DBE3DE"
     }
 }
