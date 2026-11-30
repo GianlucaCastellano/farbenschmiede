@@ -44,31 +44,19 @@ class ColorModel:
         return None
 
     @staticmethod
-    def search(
-        q: str | None = None,
-        name: str | None = None,
-        code: str | None = None,
-        hex_code: str | None = None,
-    ) -> dict[str, Any]:
-        q_val = q.strip().lower() if q else None
-        name_val = name.strip().lower() if name else None
-        code_val = code.strip().lower() if code else None
-        hex_val = hex_code.strip().lstrip("#").upper() if hex_code else None
+    def search(q: str | None = None) -> dict[str, Any]:
+        if not q or not q.strip():
+            return loadColors()
 
-        results: dict[str, Any] = {}
-        for key, data in loadColors().items():
-            c_name = data.get("name", "")
-            c_hex = data.get("hex", "")
-            if q_val and q_val not in key.lower() and q_val not in c_name.lower() and q_val.lstrip("#") not in c_hex.lstrip("#").lower():
-                continue
-            if name_val and name_val not in c_name.lower():
-                continue
-            if code_val and code_val not in key.lower():
-                continue
-            if hex_val and hex_val not in c_hex.lstrip("#").upper():
-                continue
-            results[key] = data
-        return results
+        term = q.strip().lower()
+        hex_term = term.lstrip("#")
+        return {
+            key: data
+            for key, data in loadColors().items()
+            if term in key.lower()
+            or term in data.get("name", "").lower()
+            or hex_term in data.get("hex", "").lstrip("#").lower()
+        }
 
     @staticmethod
     def create(code: str, name: str, hex_code: str) -> dict[str, Any]:

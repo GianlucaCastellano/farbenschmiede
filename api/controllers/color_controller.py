@@ -13,13 +13,8 @@ class ColorController:
         return {"colors": ColorModel.get_all()}
 
     @staticmethod
-    def search(
-        q: str | None = None,
-        name: str | None = None,
-        code: str | None = None,
-        hex_code: str | None = None,
-    ) -> dict[str, Any]:
-        results = ColorModel.search(q=q, name=name, code=code, hex_code=hex_code)
+    def search(q: str | None = None) -> dict[str, Any]:
+        results = ColorModel.search(q)
         return {"count": len(results), "colors": results}
 
     @staticmethod
