@@ -6,10 +6,7 @@
   <title>Farbenschmiede</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,80 +14,52 @@
     <header class="topbar">
       <div class="title-group">
         <h1>Farbenschmiede</h1>
-        <span id="result-count" class="count"></span>
+        <span id="count" class="muted"></span>
       </div>
-      <button id="open-add-btn" class="btn btn-primary" type="button">+ Farbe</button>
+      <button id="open-add" class="btn btn-primary" type="button">+ Farbe</button>
     </header>
 
-    <div class="search-wrap">
-      <input
-        id="search-input"
-        class="search-input"
-        type="search"
-        placeholder="Suche nach Name, RAL-Code oder Hex…"
-        autocomplete="off"
-      />
-    </div>
+    <input id="search" class="search" type="search" placeholder="Suche nach Name, RAL-Code oder Hex…" autocomplete="off" />
 
-    <main>
-      <div id="color-grid" class="color-grid"></div>
-      <p id="empty-state" class="empty-state" hidden>Keine Farben gefunden.</p>
-    </main>
+    <main id="grid" class="grid"></main>
+    <p id="empty" class="empty" hidden>Keine Farben gefunden.</p>
   </div>
 
-  <dialog id="add-dialog" class="dialog" aria-labelledby="add-dialog-title">
-    <form id="add-form" class="dialog-inner">
-      <div class="dialog-head">
-        <h2 id="add-dialog-title">Farbe hinzufügen</h2>
-        <button id="close-add-btn" class="icon-btn" type="button" aria-label="Schließen">&times;</button>
+  <dialog id="add-dialog" class="dialog">
+    <form id="add-form" class="dialog-body">
+      <h2>Farbe hinzufügen</h2>
+      <input id="add-code" type="text" placeholder="Code (z. B. RAL 1011)" required />
+      <input id="add-name" type="text" placeholder="Name (z. B. Braunbeige)" required />
+      <div class="hex-row">
+        <input id="add-picker" type="color" value="#D6C794" aria-label="Farbwähler" />
+        <input id="add-hex" type="text" value="#D6C794" maxlength="7" required />
       </div>
-
-      <label class="field">
-        <span>Code</span>
-        <input id="add-code" type="text" placeholder="RAL 1011" required />
-      </label>
-
-      <label class="field">
-        <span>Name</span>
-        <input id="add-name" type="text" placeholder="Braunbeige" required />
-      </label>
-
-      <div class="field">
-        <label for="add-hex">Hex</label>
-        <div class="hex-row">
-          <input id="add-picker" type="color" value="#D6C794" aria-label="Farbwähler" />
-          <input id="add-hex" type="text" value="#D6C794" placeholder="#D6C794" maxlength="7" required />
-        </div>
-      </div>
-
-      <p id="add-error" class="form-error" hidden></p>
-
-      <div class="dialog-actions">
-        <button id="cancel-add-btn" class="btn btn-ghost" type="button">Abbrechen</button>
+      <p id="add-error" class="error" hidden></p>
+      <div class="actions">
+        <button id="cancel-add" class="btn btn-ghost" type="button">Abbrechen</button>
         <button class="btn btn-primary" type="submit">Speichern</button>
       </div>
     </form>
   </dialog>
 
-  <dialog id="detail-dialog" class="dialog" aria-labelledby="detail-name">
-    <div class="dialog-inner">
+  <dialog id="detail-dialog" class="dialog">
+    <div class="dialog-body">
       <div id="detail-swatch" class="detail-swatch"></div>
-      <div class="detail-meta">
+      <div class="detail-row">
         <div>
-          <p id="detail-code" class="detail-code"></p>
+          <small id="detail-code" class="muted"></small>
           <h2 id="detail-name"></h2>
         </div>
-        <span id="detail-hex" class="detail-hex"></span>
+        <span id="detail-hex" class="mono muted"></span>
       </div>
-      <div class="dialog-actions">
-        <button id="close-detail-btn" class="btn btn-ghost" type="button">Schließen</button>
-        <button id="copy-hex-btn" class="btn btn-primary" type="button">Hex kopieren</button>
+      <div class="actions">
+        <button id="close-detail" class="btn btn-ghost" type="button">Schließen</button>
+        <button id="copy-hex" class="btn btn-primary" type="button">Hex kopieren</button>
       </div>
     </div>
   </dialog>
 
-  <div id="snackbar" class="snackbar" role="status" aria-live="polite" hidden></div>
-
+  <div id="toast" class="toast" hidden></div>
   <script src="app.js"></script>
 </body>
 </html>
